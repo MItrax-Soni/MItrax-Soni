@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# *𝙒𝙚𝙡𝙘𝙤𝙢𝙚 𝙩𝙤 World of 𝙈𝙖𝙩𝙧𝙞𝙭*
+# *Welcome to World of Matrix*
 
 ### `I'm Mitrax. I turn curiosity into code.`
 
